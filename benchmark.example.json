@@ -1,0 +1,10 @@
+[
+  {"question": "What dataset was used and how many images does it contain?", "doc": "paper_a_cnn_xray.pdf", "expected_pages": [2], "keywords": ["ChestX-ray14", "112,120"]},
+  {"question": "What methodology was proposed?", "doc": "paper_a_cnn_xray.pdf", "expected_pages": [2], "keywords": ["ResNet-50", "attention pooling"]},
+  {"question": "What AUC did the model achieve?", "doc": "paper_a_cnn_xray.pdf", "expected_pages": [3], "keywords": ["0.91"]},
+  {"question": "What are the limitations of the study?", "doc": "paper_a_cnn_xray.pdf", "expected_pages": [3], "keywords": ["noisy", "external"]},
+  {"question": "Which dataset do the experiments use?", "doc": "paper_b_vit_xray.pdf", "expected_pages": [2], "keywords": ["CheXpert"]},
+  {"question": "Which transformer model is fine-tuned and with what optimizer?", "doc": "paper_b_vit_xray.pdf", "expected_pages": [2], "keywords": ["ViT-B/16", "AdamW"]},
+  {"question": "How does ViT compare with ResNet-50 in mean AUC?", "doc": "paper_b_vit_xray.pdf", "expected_pages": [3], "keywords": ["0.89", "0.86"]},
+  {"question": "What future work is planned?", "doc": "paper_b_vit_xray.pdf", "expected_pages": [3], "keywords": ["hybrid", "lateral"]}
+]
